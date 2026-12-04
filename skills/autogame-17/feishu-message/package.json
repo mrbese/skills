@@ -9,6 +9,6 @@
     "commander": "^9.0.0",
     "dotenv": "^16.0.0",
     "form-data": "^4.0.5",
-    "music-metadata": "^11.11.2"
+    "music-metadata": "^11.16.0"
   }
 }
