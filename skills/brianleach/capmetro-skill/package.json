@@ -29,6 +29,6 @@
   },
   "homepage": "https://github.com/brianleach/capmetro-skill#readme",
   "dependencies": {
-    "protobufjs": "^8.0.0"
+    "protobufjs": "^8.8.0"
   }
 }
